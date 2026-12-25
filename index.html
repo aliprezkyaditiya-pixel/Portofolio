@@ -1,21 +1,98 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Alief Rezky - Web Developer</title>
-    <meta name="description" content="Portofolio Alief Rezky Aditya berisi project web, roblox, dan coding." />
-    
+    <title>Alief Rezky Aditya — Web Developer & Pelajar PPLG</title>
+    <meta name="description" content="Portofolio resmi Alief Rezky Aditya, Web Developer dan pelajar SMK Negeri 1 Mempura jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) asal Lubuk Dalam, Riau." />
+    <meta name="keywords" content="Alief Rezky Aditya, Web Developer Riau, PPLG SMK Negeri 1 Mempura, Portofolio Alief, Freelance Web Developer Indonesia" />
+    <meta name="author" content="Alief Rezky Aditya" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://portofolio-seven-mocha.vercel.app/" />
+
+    <!-- Open Graph (WhatsApp, Discord, Sosmed) -->
+    <meta property="og:title" content="Alief Rezky Aditya — Web Developer" />
+    <meta property="og:description" content="Portofolio resmi Alief Rezky Aditya, pelajar PPLG SMK Negeri 1 Mempura & Web Developer asal Lubuk Dalam, Riau." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://portofolio-seven-mocha.vercel.app/" />
+    <meta property="og:image" content="https://portofolio-seven-mocha.vercel.app/images/alief.jpg" />
+    <meta property="og:locale" content="id_ID" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Alief Rezky Aditya — Web Developer" />
+    <meta name="twitter:description" content="Portofolio resmi Alief Rezky Aditya: project web, coding, dan pengembangan gim." />
+    <meta name="twitter:image" content="https://portofolio-seven-mocha.vercel.app/images/alief.jpg" />
+
+    <!-- Structured Data (JSON-LD) untuk Google & AI -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Alief Rezky Aditya",
+      "alternateName": ["Alief", "Alief Rezky"],
+      "description": "Web Developer dan pelajar SMK Negeri 1 Mempura jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) asal Lubuk Dalam, Riau, Indonesia. Berfokus pada pengembangan web, vibe coding, dan game 2D Unity.",
+      "url": "https://portofolio-seven-mocha.vercel.app/",
+      "image": "https://portofolio-seven-mocha.vercel.app/images/alief.jpg",
+      "email": "mailto:aliefrezkiaditiya@gmail.com",
+      "jobTitle": "Web Developer & Pelajar PPLG",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lubuk Dalam",
+        "addressRegion": "Riau",
+        "addressCountry": "ID"
+      },
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "SMK Negeri 1 Mempura",
+        "department": "Pengembangan Perangkat Lunak dan Gim (PPLG)"
+      },
+      "alumniOf": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "SMP Negeri 1 Lubuk Dalam"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "SD Negeri 06 Sialang Baru"
+        }
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Sertifikat Fundamental Game 2D Unity",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "CodingStudio.id"
+        }
+      },
+      "knowsAbout": [
+        "Web Development",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "PHP",
+        "SQL",
+        "Unity 2D",
+        "Game Development",
+        "Vibe Coding"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/alief_jb/"
+      ]
+    }
+    </script>
+
     <!-- CSS -->
     <link rel="stylesheet" href="styles.css">
-    
+
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Icons -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    
+
     <!-- AOS Animation -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
@@ -37,7 +114,7 @@
                 <span class="logo-text">Alief</span>
                 <span class="logo-dot"></span>
             </div>
-            
+
             <div class="menu-toggle" id="menuToggle">
                 <span></span>
                 <span></span>
@@ -61,13 +138,11 @@
             <div class="hero">
                 <div class="hero-content">
                     <h1 class="hero-title">
-                        <span class="title-line">Hi, I'm <span class="highlight">Alief</span></span>
-                        <span class="title-line">Full Stack Developer</span>
-                        <span class="title-line">& Mobile Apps Development</span>
+                        <span class="title-line">Hi, I'm <span class="highlight">Alief Rezky Aditya</span></span>
+                        <span class="title-line">Web Developer</span>
                     </h1>
                     <p class="hero-description">
-                        I create immersive digital experiences with smooth animations and interactive 3D elements.
-                        Based in Lubuk Dalam, working worldwide.
+                        Alief Rezky Aditya adalah pelajar SMK Negeri 1 Mempura jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) asal Lubuk Dalam, Riau. Fokus membangun website modern dan memperdalam web development.
                     </p>
                     <div class="hero-buttons">
                         <a href="#projects" class="btn primary">View Work</a>
@@ -86,21 +161,21 @@
                                 <i class="ri-code-line"></i>
                             </div>
                             <h3>Web Development</h3>
-                            <p>Building responsive and performant websites with modern technologies</p>
+                            <p>Membangun website responsif dan cepat dengan HTML, CSS, JavaScript, dan PHP.</p>
                         </div>
                         <div class="service-card" data-aos="fade-up" data-aos-delay="100">
                             <div class="service-icon design">
                                 <i class="ri-cube-line"></i>
                             </div>
-                            <h3>3D Design</h3>
-                            <p>Creating immersive 3D experiences with Three.js and WebGL</p>
+                            <h3>3D Web Experiment</h3>
+                            <p>Eksplorasi visual interaktif dan elemen 3D sederhana menggunakan Three.js.</p>
                         </div>
                         <div class="service-card" data-aos="fade-up" data-aos-delay="200">
                             <div class="service-icon mobile">
-                                <i class="ri-smartphone-line"></i>
+                                <i class="ri-gamepad-line"></i>
                             </div>
-                            <h3>Mobile Apps</h3>
-                            <p>Developing cross-platform mobile applications with React Native</p>
+                            <h3>Game 2D Fundamentals</h3>
+                            <p>Dasar pengembangan game 2D menggunakan Unity hasil pembelajaran bersertifikat.</p>
                         </div>
                     </div>
                 </div>
@@ -112,19 +187,19 @@
                     <div class="stats-grid">
                         <div class="stat-item" data-aos="zoom-in">
                             <span class="stat-number">10+</span>
-                            <span class="stat-label">Projects</span>
+                            <span class="stat-label">Projects & Latihan</span>
                         </div>
                         <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
-                            <span class="stat-number">0</span>
-                            <span class="stat-label">Clients</span>
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Years Learning</span>
                         </div>
                         <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
-                            <span class="stat-number">3+</span>
-                            <span class="stat-label">Years</span>
+                            <span class="stat-number">1</span>
+                            <span class="stat-label">Official Certificate</span>
                         </div>
                         <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
-                            <span class="stat-number">10+</span>
-                            <span class="stat-label">Projects</span>
+                            <span class="stat-number">PPLG</span>
+                            <span class="stat-label">SMKN 1 Mempura</span>
                         </div>
                     </div>
                 </div>
@@ -147,20 +222,18 @@
                 <div class="about-wrapper">
                     <div class="about-left" data-aos="fade-right">
                         <div class="about-image">
-                            <img src="./images/alief.jpg" alt="Profile">
+                            <img src="./images/alief.jpg" alt="Foto profil Alief Rezky Aditya, Web Developer dan pelajar SMK Negeri 1 Mempura">
                             <div class="experience-badge">
                                 <span class="years">3+</span>
-                                <span class="label">Years Experience</span>
+                                <span class="label">Years Learning</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="about-right" data-aos="fade-left">
-                        <h3>Full Stack Developer & Mobile Apps Development</h3>
+                        <h3>Web Developer & Pelajar PPLG</h3>
                         <p class="about-text">
-                            I am very enthusiastic about creating immersive digital experiences that push the boundaries of what is possible on the web.
-                             My journey in the world of technology began when I was 11 years old.
-                              I once stopped learning about technology due to device limitations, but I did not give up. I tried to get a powerful device, and then I went back to exploring technology until now.
+                            Saya Alief Rezky Aditya, pelajar di SMK Negeri 1 Mempura jurusan Pengembangan Perangkat Lunak dan Gim (PPLG). Perjalanan saya di dunia teknologi dimulai sejak usia 11 tahun dari hobi membuat server game hingga belajar pemrograman web. Saat ini saya menggabungkan metode vibe coding dengan pendalaman fundamental web development serta bahasa Inggris.
                         </p>
 
                         <div class="about-tabs">
@@ -174,21 +247,21 @@
                             <div class="timeline">
                                 <div class="timeline-item">
                                     <div class="timeline-date">2025 - Present</div>
-                                    <h4>Vibe Code</h4>
-                                    <p class="company">Full Stack Developer</p>
-                                    <p>As times have changed, I followed it and chose to become a vibe code because I already have a little fundamental knowledge, so I want to accelerate my progress with the help of this artificial technology</p>
+                                    <h4>Vibe Coding & Web Development</h4>
+                                    <p class="company">Independent Learning & Projects</p>
+                                    <p>Menggunakan pendekatan vibe coding untuk mempercepat pembuatan proyek sembari terus mendalami dan belajar fundamental Web Development secara bertahap.</p>
                                 </div>
                                 <div class="timeline-item">
                                     <div class="timeline-date">2022 - 2024</div>
-                                    <h4>Website Developer</h4>
-                                    <p class="company">Full Stack Developer</p>
-                                    <p>I am learning the fundamentals of Full Stack Development, I am learning from the beginning HTML, CSS, JavaScript</p>
+                                    <h4>Belajar Website Development</h4>
+                                    <p class="company">Self-Taught</p>
+                                    <p>Mulai mempelajari dasar-dasar pengembangan web dari nol meliputi HTML, CSS, dan JavaScript.</p>
                                 </div>
                                 <div class="timeline-item">
                                     <div class="timeline-date">2020 - 2022</div>
-                                    <h4>Game Developer</h4>
-                                    <p class="company">Creating Your Own Growtopia Server</p>
-                                    <p>I created a Growtopia server on my own, starting just as a hobby until now I like technology</p>
+                                    <h4>Game Server Hobbyist</h4>
+                                    <p class="company">Membuat Server Growtopia Sendiri</p>
+                                    <p>Membangun server Growtopia secara mandiri sebagai hobi awal yang memicu ketertarikan pada dunia teknologi dan coding.</p>
                                 </div>
                             </div>
                         </div>
@@ -197,16 +270,34 @@
                         <div class="tab-content" id="education-tab">
                             <div class="education-grid">
                                 <div class="edu-card">
-                                    <i class="ri-graduation-cap-line"></i>
-                                    <h4>Sekolah Dasar</h4>
-                                    <p class="institution">Sekolah Dasar Negri 06</p>
-                                    <p class="year">2017 - 2023</p>
+                                    <i class="ri-code-s-slash-line"></i>
+                                    <h4>SMK Negeri 1 Mempura</h4>
+                                    <p class="institution">Pengembangan Perangkat Lunak dan Gim (PPLG)</p>
+                                    <p class="year">2026 - Present</p>
+                                </div>
+                                <div class="edu-card">
+                                    <i class="ri-award-line"></i>
+                                    <h4>CodingStudio.id</h4>
+                                    <p class="institution">Course Fundamental Game 2D Unity (Sertifikat Resmi)</p>
+                                    <p class="year">Completed</p>
+                                </div>
+                                <div class="edu-card">
+                                    <i class="ri-book-open-line"></i>
+                                    <h4>MySkill.id</h4>
+                                    <p class="institution">Mendalami Web Development & Bahasa Inggris</p>
+                                    <p class="year">Ongoing</p>
                                 </div>
                                 <div class="edu-card">
                                     <i class="ri-pencil-ruler-2-line"></i>
                                     <h4>Sekolah Menengah Pertama</h4>
-                                    <p class="institution">Sekolah Menengah Pertama 01</p>
+                                    <p class="institution">SMP Negeri 1 Lubuk Dalam</p>
                                     <p class="year">2023 - 2026</p>
+                                </div>
+                                <div class="edu-card">
+                                    <i class="ri-graduation-cap-line"></i>
+                                    <h4>Sekolah Dasar</h4>
+                                    <p class="institution">SD Negeri 06 Sialang Baru</p>
+                                    <p class="year">2017 - 2023</p>
                                 </div>
                             </div>
                         </div>
@@ -219,16 +310,20 @@
                                     <span class="value">Alief Rezky Aditya</span>
                                 </div>
                                 <div class="info-item">
-                                    <span class="label">Age:</span>
-                                    <span class="value">15 Years</span>
+                                    <span class="label">School:</span>
+                                    <span class="value">SMK Negeri 1 Mempura (PPLG)</span>
                                 </div>
                                 <div class="info-item">
                                     <span class="label">Location:</span>
-                                    <span class="value">Lubuk Dalam, Riau</span>
+                                    <span class="value">Lubuk Dalam, Riau, Indonesia</span>
                                 </div>
                                 <div class="info-item">
                                     <span class="label">Email:</span>
-                                    <span class="value">aliefrezkyaditiya@gmail.com</span>
+                                    <span class="value">aliefrezkiaditiya@gmail.com</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">Instagram:</span>
+                                    <span class="value"><a href="https://www.instagram.com/alief_jb?knvt=Zm83bjh5MHA4bGk0" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">@alief_jb</a></span>
                                 </div>
                                 <div class="info-item">
                                     <span class="label">Freelance:</span>
@@ -247,14 +342,14 @@
                 <div class="section-header" data-aos="fade-up">
                     <span class="section-subtitle">My Expertise</span>
                     <h2 class="section-title">Technical <span>Skills</span></h2>
-                    <p class="section-description">Mastering various technologies to build complete web solutions</p>
+                    <p class="section-description">Teknologi yang sedang saya gunakan dan dalami</p>
                 </div>
 
-                <!-- Frontend Skills -->
+                <!-- Web Development Skills -->
                 <div class="skills-category" data-aos="fade-up">
                     <h3 class="category-title">
                         <i class="ri-code-box-line"></i>
-                        Frontend Development
+                        Web Development
                     </h3>
                     <div class="skills-grid">
                         <div class="skill-card">
@@ -262,7 +357,7 @@
                             <div class="skill-info">
                                 <h4>HTML5</h4>
                                 <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="98"></div>
+                                    <div class="skill-progress" data-progress="85"></div>
                                 </div>
                             </div>
                         </div>
@@ -271,7 +366,7 @@
                             <div class="skill-info">
                                 <h4>CSS3</h4>
                                 <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="95"></div>
+                                    <div class="skill-progress" data-progress="80"></div>
                                 </div>
                             </div>
                         </div>
@@ -280,80 +375,7 @@
                             <div class="skill-info">
                                 <h4>JavaScript</h4>
                                 <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="92"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon react"><i class="fab fa-react"></i></div>
-                            <div class="skill-info">
-                                <h4>React.js</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="90"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon vue"><i class="fab fa-vuejs"></i></div>
-                            <div class="skill-info">
-                                <h4>Vue.js</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="85"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon angular"><i class="fab fa-angular"></i></div>
-                            <div class="skill-info">
-                                <h4>Angular</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="82"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon bootstrap"><i class="fab fa-bootstrap"></i></div>
-                            <div class="skill-info">
-                                <h4>Bootstrap</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="94"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon tailwind"><i class="fab fa-tailwind"></i></div>
-                            <div class="skill-info">
-                                <h4>Tailwind CSS</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="92"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Backend Skills -->
-                <div class="skills-category" data-aos="fade-up">
-                    <h3 class="category-title">
-                        <i class="ri-server-line"></i>
-                        Backend Development
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-card">
-                            <div class="skill-icon node"><i class="fab fa-node"></i></div>
-                            <div class="skill-info">
-                                <h4>Node.js</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="88"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon python"><i class="fab fa-python"></i></div>
-                            <div class="skill-info">
-                                <h4>Python</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="90"></div>
+                                    <div class="skill-progress" data-progress="70"></div>
                                 </div>
                             </div>
                         </div>
@@ -362,89 +384,44 @@
                             <div class="skill-info">
                                 <h4>PHP</h4>
                                 <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="85"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon csharp"><i class="fas fa-code"></i></div>
-                            <div class="skill-info">
-                                <h4>C#</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="80"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon cpp"><i class="fas fa-code"></i></div>
-                            <div class="skill-info">
-                                <h4>C++</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="75"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon sql"><i class="fas fa-database"></i></div>
-                            <div class="skill-info">
-                                <h4>SQL</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="87"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon mongo"><i class="fas fa-database"></i></div>
-                            <div class="skill-info">
-                                <h4>MongoDB</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="86"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon aws"><i class="fas fa-cloud"></i></div>
-                            <div class="skill-info">
-                                <h4>AWS</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="78"></div>
+                                    <div class="skill-progress" data-progress="65"></div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Tools -->
+                <!-- Database & Game -->
                 <div class="skills-category" data-aos="fade-up">
                     <h3 class="category-title">
-                        <i class="ri-tools-line"></i>
-                        Tools & Technologies
+                        <i class="ri-server-line"></i>
+                        Database, Game & Tools
                     </h3>
                     <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon sql"><i class="fas fa-database"></i></div>
+                            <div class="skill-info">
+                                <h4>SQL / MySQL</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="65"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon csharp"><i class="fas fa-gamepad"></i></div>
+                            <div class="skill-info">
+                                <h4>Unity 2D (C#)</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="60"></div>
+                                </div>
+                            </div>
+                        </div>
                         <div class="skill-card">
                             <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
                             <div class="skill-info">
                                 <h4>Git</h4>
                                 <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="92"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon docker"><i class="fab fa-docker"></i></div>
-                            <div class="skill-info">
-                                <h4>Docker</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="82"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon figma"><i class="fab fa-figma"></i></div>
-                            <div class="skill-info">
-                                <h4>Figma</h4>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="88"></div>
+                                    <div class="skill-progress" data-progress="70"></div>
                                 </div>
                             </div>
                         </div>
@@ -453,7 +430,7 @@
                             <div class="skill-info">
                                 <h4>Three.js</h4>
                                 <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="94"></div>
+                                    <div class="skill-progress" data-progress="55"></div>
                                 </div>
                             </div>
                         </div>
@@ -472,55 +449,55 @@
 
                 <div class="projects-grid">
                     <div class="project-card" data-aos="fade-up">
-                        <img src="./images/project1.png" alt="Project 1">
+                        <img src="./images/project1.png" alt="Tampilan Coffee Website karya Alief Rezky Aditya">
                         <div class="project-overlay">
                             <h3>Coffee Website</h3>
-                            <p>Coffe Website Dengan Fitur Menarik</p>
+                            <p>Coffee Website dengan tampilan modern dan fitur menarik</p>
                             <div class="project-tags">
-                                <span>Html</span>
-                                <span>Css.js</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
                                 <span>JavaScript</span>
                             </div>
-                            <a href="https://web-coffee-three.vercel.app/" class="btn small">View Project</a>
+                            <a href="https://web-coffee-three.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn small">View Project</a>
                         </div>
                     </div>
                     <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-                        <img src="./images/project2.png" alt="Project 2">
+                        <img src="./images/project2.png" alt="Tampilan Website Rental PS karya Alief Rezky Aditya">
                         <div class="project-overlay">
-                            <h3>Rental Ps Website</h3>
-                            <p>Website Rental Ps Dengan Fitur komplit</p>
+                            <h3>Rental PS Website</h3>
+                            <p>Website Rental PS dengan fitur komplit</p>
                             <div class="project-tags">
-                                <span>Js</span>
+                                <span>JavaScript</span>
                                 <span>Firebase</span>
-                                <span>Html</span>
+                                <span>HTML</span>
                             </div>
-                            <a href="https://rental-ps-lac.vercel.app/" class="btn small">View Project</a>
+                            <a href="https://rental-ps-lac.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn small">View Project</a>
                         </div>
                     </div>
                     <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                        <img src="./images/coomingsoon.png" alt="Project 3">
+                        <img src="./images/coomingsoon.png" alt="Project berikutnya dari Alief Rezky Aditya segera hadir">
                         <div class="project-overlay">
-                            <h3>Cooming Soon</h3>
-                            <p>Cooming Soon</p>
+                            <h3>Coming Soon</h3>
+                            <p>Coming Soon</p>
                             <div class="project-tags">
                                 <span>-</span>
                                 <span>-</span>
                                 <span>-</span>
                             </div>
-                            <a href="#" class="btn small">Cooming Soon</a>
+                            <a href="#" class="btn small">Coming Soon</a>
                         </div>
                     </div>
                     <div class="project-card" data-aos="fade-up" data-aos-delay="300">
-                        <img src="./images/coomingsoon.png" alt="Project 4">
+                        <img src="./images/coomingsoon.png" alt="Project berikutnya dari Alief Rezky Aditya segera hadir">
                         <div class="project-overlay">
-                            <h3>Cooming Soon</h3>
-                            <p>Cooming Soon</p>
+                            <h3>Coming Soon</h3>
+                            <p>Coming Soon</p>
                             <div class="project-tags">
                                 <span>-</span>
                                 <span>-</span>
                                 <span>-</span>
                             </div>
-                            <a href="#" class="btn small">Cooming Soon</a>
+                            <a href="#" class="btn small">Coming Soon</a>
                         </div>
                     </div>
                 </div>
@@ -541,7 +518,7 @@
                             <i class="ri-map-pin-line"></i>
                             <div>
                                 <h4>Location</h4>
-                                <p>Indonesia, Lubuk dalam</p>
+                                <p>Lubuk Dalam, Riau, Indonesia</p>
                             </div>
                         </div>
                         <div class="contact-item">
@@ -554,8 +531,15 @@
                         <div class="contact-item">
                             <i class="ri-phone-line"></i>
                             <div>
-                                <h4>Phone</h4>
+                                <h4>Phone / WhatsApp</h4>
                                 <p>+62 822 8473 1958</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="ri-instagram-line"></i>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p><a href="https://www.instagram.com/alief_jb?knvt=Zm83bjh5MHA4bGk0" target="_blank" rel="noopener noreferrer" style="color: var(--gray); text-decoration: none;">@alief_jb</a></p>
                             </div>
                         </div>
                     </div>
@@ -581,12 +565,7 @@
 
     <!-- Scripts -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
-
 </html>
-
-
-
