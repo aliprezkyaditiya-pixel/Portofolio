@@ -1,0 +1,24 @@
+# Alief Rezky Aditya
+
+Alief Rezky Aditya adalah seorang Web Developer dan pelajar SMK Negeri 1 Mempura jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) asal Lubuk Dalam, Riau, Indonesia.
+
+## Pendidikan & Pembelajaran
+- **SMK Negeri 1 Mempura** — Pengembangan Perangkat Lunak dan Gim (PPLG), 2026–Sekarang
+- **CodingStudio.id** — Menyelesaikan course Fundamental Game 2D Unity (bersertifikat resmi)
+- **MySkill.id** — Sedang mendalami Web Development dan Bahasa Inggris
+- **SMP Negeri 1** — 2023–2026
+- **SD Negeri 06** — 2017–2023
+
+## Pengalaman & Fokus
+- **2025–Sekarang**: Vibe Coding dan pendalaman fundamental Web Development
+- **2022–2024**: Belajar mandiri HTML, CSS, dan JavaScript
+- **2020–2022**: Membuat dan mengelola server Growtopia
+
+## Proyek Unggulan
+- **Coffee Website**: https://web-coffee-three.vercel.app/
+- **Rental PS Website**: https://rental-ps-lac.vercel.app/
+
+## Kontak & Profil Resmi
+- Website: https://portofolio-seven-mocha.vercel.app/
+- Email: aliefrezkiaditiya@gmail.com
+- Instagram: https://www.instagram.com/alief_jb/
